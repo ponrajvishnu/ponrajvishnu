@@ -13,9 +13,9 @@
   <a href="https://linkedin.com/in/ponrajsm">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn profile" />
   </a>
-  <a href="mailto:ponrajsm@gmail.com">
+  <!-- <a href="mailto:ponrajsm@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-1A1B27?style=for-the-badge&logo=gmail&logoColor=F7768E" alt="Email" />
-  </a>
+  </a> -->
 </p>
 
 ---
